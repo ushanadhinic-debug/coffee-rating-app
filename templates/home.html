@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="panel">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h4 mb-0">Vote for your favourite coffee</h1>
+    <span class="text-muted">Total votes: <strong id="total">0</strong></span>
+  </div>
+
+  <div id="error" class="alert alert-danger d-none" role="alert"></div>
+
+  <ul id="items" class="list-group list-group-flush">
+    <li class="list-group-item text-muted">Loading...</li>
+  </ul>
+</div>
+{% endblock %}
+
+{% block javascript %}
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+{% endblock %}
