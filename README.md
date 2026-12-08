@@ -44,7 +44,7 @@ curl -X POST http://127.0.0.1:5000/items/9999/vote   # -> 404
 ```
 
 ## Screenshot
-![Screenshot](SCREENSHOT_NAME.jpg)
+![Screenshot](Screenshot_20261208_152317.jpg)
 
 ## Project structure
 ```
