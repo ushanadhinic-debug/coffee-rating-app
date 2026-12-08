@@ -1,0 +1,32 @@
+body { background: #f4f6f9; }
+
+.panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.coffee-item { padding: 1rem 0.5rem; }
+
+.coffee-item.leader {
+  background: #fff8e1;
+  border-left: 5px solid #ffb300;
+  border-radius: 6px;
+}
+
+.coffee-name { font-size: 1.1rem; font-weight: 600; }
+
+.share-bar { height: 6px; margin-top: 6px; }
+
+.vote-count {
+  min-width: 3rem;
+  font-size: 1rem;
+}
+
+/* ---- Dark mode ---- */
+body.dark { background: #121417; color: #e9ecef; }
+body.dark .panel { background: #1e2227; color: #e9ecef; box-shadow: none; }
+body.dark .list-group-item { background: transparent; color: #e9ecef; border-color: #3b424b; }
+body.dark .coffee-item.leader { background: #3a3220; }
+body.dark .text-muted { color: #9aa4af !important; }
